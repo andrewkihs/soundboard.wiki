@@ -23,11 +23,13 @@ Soundboard is a clone of Soundcloud - a (mostly) free online audio streaming and
 ## 5. Playhead (1 day)
  - Playhead at the bottom of page that persists throughout visitation of other pages
  - Play/skip/pause interface
-
-## 5. Like/Comment (1 days)
+- Playhead will be able to adjust volume and scrub through song
+## 5. Like/Comment/Follow (1.5 days)
 - Logged in users will be able to like songs
 - Users will be able to post comments on songs
 - Users will be able to add songs to playlists
+- Users will be able to follow other artists
+- User pages will show following/followers
 
 ## 6. Feed (1.5 days)
  - A user's home will be a selection of curated playlists with a variety of genres nearly identical to splash screen
