@@ -24,6 +24,7 @@ Soundboard is a clone of Soundcloud - a (mostly) free online audio streaming and
  - Playhead at the bottom of page that persists throughout visitation of other pages
  - Play/skip/pause interface
 - Playhead will be able to adjust volume and scrub through song
+
 ## 5. Like/Comment/Follow (1.5 days)
 - Logged in users will be able to like songs
 - Users will be able to post comments on songs
@@ -46,8 +47,9 @@ Soundboard is a clone of Soundcloud - a (mostly) free online audio streaming and
 ## 9 Production README (0.5 days)
 
 ##Bonus
-- Waveforms populated by songs are true representation
-- User messages
-- Song search
-- User's streaming data is displayed
+### Accurate waveform representation
+- Songs audio will be parsed into a waveform representation shown in the user's feed
+- This will most likely occur through a backend library
+###Song search
+- User will be able to search through all available playlists/artists/songs on top of UI
 
