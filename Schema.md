@@ -12,17 +12,22 @@
 | gender | string      |      not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-- username is unique and indexed
-- email is unique and indexed
-- session_token is unique and indexed
+- `username` is unique and indexed
+- `email` is unique and indexed
+- `session_token` is unique and indexed
 
 
 ## Songs
 | Column Name     | Data Type | Details      |  
 | ----------- | ----------- | ----------- |
 |id      | integer       | not null, primary key |
-| title   | string        | not null, primary key |
-| artist | string       |      not null, indexed |
-| uploader_id| integer      |      not null, indexed |
+| artist_id | integer       |      not null, indexed, foreign key |
+| playlist_id | integer       |      not null, indexed, foreign key |
+| title   | string        | not null, indexed |
+| description   | string        |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+- `title` is indexed
+- `artist_id` references users
+- `playlist_id` references playlist
