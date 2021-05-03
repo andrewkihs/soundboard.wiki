@@ -12,9 +12,9 @@
 | gender | string      |      not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-- `username` is unique and indexed
-- `email` is unique and indexed
-- `session_token` is unique and indexed
+- index on `username, unique: true`]
+- index on `email, unique: true`
+- index on `session_token, unique: true`
 
 
 ## Songs
@@ -27,8 +27,8 @@
 | description   | string        |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
-- `title` is indexed
+- index on `[:playlist_id, :title] unique: true`
+- index on `liker_id`
 - `artist_id` references `users`
 - `playlist_id` references `playlist`
 
@@ -41,8 +41,7 @@
 | description   | string        |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
-- `title` is indexed
+- index on `[:title, :author_id]`
 - `author_id` references `users` table
 
 ## Likes
@@ -53,7 +52,7 @@
 | song_id  | integer        | not null, indexed, foreign_key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
+- index on `[:liker_id, :song_id], unique: true`
 - `liker_id` references `users` table
 - `song_id` references `songs` table
 
@@ -66,8 +65,22 @@
 | body  | string        | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-- `user_id` references `users` table
-- `songs_id` references `songs` table
+- index on `user_id`
+- index on `song_id`
+- `user_id` references `users`
+- `songs_id` references `songs`
+
+## Follows
+| Column Name     | Data Type | Details      |  
+| ----------- | ----------- | ----------- |
+|id      | integer       | not null, primary key |
+| follower_id   | integer        | not null, indexed, foreign_key |
+| followee_id   | integer        | not null, indexed, foreign_key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+- index on `[:follower_id, :followee_id], unique: true`
+- `follower_id` references `users`
+- `folowee_id` references `songs`
 
 ## Bonus
 ### Polymorphic likes association
