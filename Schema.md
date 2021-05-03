@@ -1,5 +1,5 @@
 # Postgres Database Schema
-## Users
+## users
 | Column Name     | Data Type | Details      |  
 | ----------- | ----------- | ----------- |
 |id      | integer       | not null, primary key |
@@ -17,7 +17,7 @@
 - index on `session_token, unique: true`
 
 
-## Songs
+## songs
 | Column Name     | Data Type | Details      |  
 | ----------- | ----------- | ----------- |
 |id      | integer       | not null, primary key |
@@ -44,7 +44,7 @@
 - index on `[:title, :author_id]`
 - `author_id` references `users` table
 
-## Likes
+## likes
 | Column Name     | Data Type | Details      |  
 | ----------- | ----------- | ----------- |
 |id      | integer       | not null, primary key |
@@ -56,7 +56,7 @@
 - `liker_id` references `users` table
 - `song_id` references `songs` table
 
-## Comments
+## comments
 | Column Name     | Data Type | Details      |  
 | ----------- | ----------- | ----------- |
 |id      | integer       | not null, primary key |
@@ -70,7 +70,7 @@
 - `user_id` references `users`
 - `songs_id` references `songs`
 
-## Follows
+## follows
 | Column Name     | Data Type | Details      |  
 | ----------- | ----------- | ----------- |
 |id      | integer       | not null, primary key |
