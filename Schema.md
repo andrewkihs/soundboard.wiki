@@ -29,5 +29,5 @@
 | updated_at | datetime | not null |
 
 - `title` is indexed
-- `artist_id` references users
-- `playlist_id` references playlist
+- `artist_id` references `users`
+- `playlist_id` references `playlist`
