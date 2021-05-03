@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-| Syntax      | Description | Syntax      |  
+| Column Name     | Data Type | Details      |  
 | ----------- | ----------- | ----------- |
 | Header      | Title       |. test
 | Paragraph   | Text        |.  test
