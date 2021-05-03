@@ -2,5 +2,6 @@
 
 | Column Name     | Data Type | Details      |  
 | ----------- | ----------- | ----------- |
-| Header      | Title       |. test
-| Paragraph   | Text        |.  test
+|id      | integer       | not null, primary key |
+| title   | string        | not null, primary key |
+| artist. | string.       |.      not null, indexed |
