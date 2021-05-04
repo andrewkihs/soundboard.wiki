@@ -113,6 +113,7 @@
 | song_id   | integer       | not null, indexed, foreign_key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
 -`tag_id` references `tags`
 -`song_id` references `song`
 
