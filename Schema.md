@@ -114,9 +114,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
--`tag_id` references `tags`
+- `tag_id` references `tags`
 
--`song_id` references `song`
+- `song_id` references `song`
 
 ## Bonus
 ### Polymorphic likes association
