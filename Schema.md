@@ -10,6 +10,11 @@
 | display_name   | string        | not null |
 | age | integer      |      not null |
 | gender | string      |      not null |
+| bio | string      |      |
+| city | string      |      |
+| country | string      |      |
+| first_name | string      |      |
+| last_name | string      |      |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - index on `username, unique: true`
