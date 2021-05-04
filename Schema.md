@@ -9,7 +9,7 @@
 | email | string       |      not null, indexed, unique |
 | display_name   | string        | not null |
 | age | integer      |      not null |
-| gender | string      |      not null |
+| gender | string      |       |
 | bio | string      |      |
 | city | string      |      |
 | country | string      |      |
