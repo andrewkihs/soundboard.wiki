@@ -115,6 +115,7 @@
 | updated_at | datetime | not null |
 
 -`tag_id` references `tags`
+
 -`song_id` references `song`
 
 ## Bonus
