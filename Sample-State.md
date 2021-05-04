@@ -3,7 +3,7 @@
   entities: {
     users: {
       1: {
-        id: 1, // example of logged in user, private information such as email and gender included
+        id: 1, // example of logged in user, private information and info shown in bio are displayed
         username: "aphextwin1",
         email: "RichardDJames@gmail.com",
         displayName: "Aphex Twin",
@@ -91,7 +91,7 @@
       },
       follows: {
         1: {
-          id: 1, // user following another
+          id: 1,
           followerID: 2,
           followeeID: 1,
         },
