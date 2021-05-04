@@ -22,7 +22,6 @@
 | ----------- | ----------- | ----------- |
 |id      | integer       | not null, primary key |
 | artist_id | integer       |      not null, indexed, foreign key |
-| playlist_id | integer       |      not null, indexed, foreign key |
 | title   | string        | not null, indexed |
 | description   | string        |  |
 | created_at | datetime | not null |
@@ -30,7 +29,7 @@
 - index on `[:playlist_id, :title] unique: true`
 - index on `liker_id`
 - `artist_id` references `users`
-- `playlist_id` references `playlist`
+
 
 ## Playlists
 | Column Name     | Data Type | Details      |  
@@ -63,6 +62,7 @@
 | user_id   | integer        | not null, indexed, foreign_key |
 | song_id   | integer        | not null, indexed, foreign_key |
 | body  | string        | not null |
+
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - index on `user_id`
@@ -81,6 +81,35 @@
 - index on `[:follower_id, :followee_id], unique: true`
 - `follower_id` references `users`
 - `folowee_id` references `songs`
+
+## tags
+| Column Name     | Data Type | Details      |  
+| ----------- | ----------- | ----------- |
+|id      | integer       | not null, primary key |
+| tag_name   | string       | not null, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+
+## playlist_joins
+| Column Name     | Data Type | Details      |  
+| ----------- | ----------- | ----------- |
+|id      | integer       | not null, primary key |
+| playlist_id   | integer        | not null, indexed, foreign_key |
+| song_id   | integer        | not null, indexed, foreign_key |
+- `playlist_id` references `playlists`
+- `song_id` references `songs` 
+
+## tags_joins
+| Column Name     | Data Type | Details      |  
+| ----------- | ----------- | ----------- |
+|id      | integer       | not null, primary key |
+| tag_id   | integer       | not null, indexed, foreign_key |
+| song_id   | integer       | not null, indexed, foreign_key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+-`tag_id` references `tags`
+-`song_id` references `song`
 
 ## Bonus
 ### Polymorphic likes association
