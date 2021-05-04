@@ -113,7 +113,7 @@
         },
       },
       playlistJoins: {
-        // song is made up of
+        // joins tables that references both playlist and songs separately
         1: {
           id: 1,
           playlist_id: 3,
