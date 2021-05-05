@@ -52,7 +52,7 @@ Note: Not building out comment deleting/updating for minimum viable product
 - `POST /api/users/:user_id/follow` - follows a user
 - `DElETE /api/follow/:id` - user unfollows
 
-Note: Requires current user to be logged in. User's following/follower information will be displayed on their profile through a GET route. GET route for follow table is superfluous.
+Note: Requires current user to be logged in. User's following/follower information will be displayed on their profile through a `GET` route. `GET` route for follow table is superfluous.
 
 
 Note: Not building out comment deleting/updating for minimum viable product
