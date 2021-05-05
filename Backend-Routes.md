@@ -25,7 +25,7 @@ Note: Not planning on implementing a user delete function
 - `PATCH /api/song/:id` - updates a song, returns information for updated song
 - `DELETE /api/song/:id` - deletes a song
 
-Note: POST, PATCH, DELETE methods are only available to the owner of a song.
+Note: `POST`, `PATCH`, `DELETE` methods are only available to the owner of a song.
 
 ### `playlists`
 - `POST /api/user/playlist` - user creates a playlist
@@ -33,7 +33,7 @@ Note: POST, PATCH, DELETE methods are only available to the owner of a song.
 - `DELETE /api/user/playlists/:id` - user deletes a playlist
 - `GET /api/user/playlist.:id` - returns information from specific playlist
 
-Note: All routes except GET/POST require user to be logged in AND owner of playlist
+Note: All routes except `GET`/`POST` require user to be logged in AND owner of playlist
 
 ### `likes`
 - `POST /api/song/like` - user likes a song
