@@ -1,1 +1,11 @@
-asdfasdf
+# Backend Routes
+
+## HTML
+- `GET /` `StaticPagesController#root`
+
+## API Endpoints
+
+### `users`
+### `songs`
+### `likes`
+### `playlists`
