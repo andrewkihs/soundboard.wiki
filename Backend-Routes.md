@@ -31,7 +31,7 @@ Note: `POST`, `PATCH`, `DELETE` methods are only available to the owner of a son
 - `POST /api/user/playlist` - user creates a playlist
 - `PATCH /api/user/playlist/:id` - user edits a playlist
 - `DELETE /api/user/playlists/:id` - user deletes a playlist
-- `GET /api/user/playlist.:id` - returns information from specific playlist
+- `GET /api/user/playlist/:id` - returns information from specific playlist
 
 Note: All routes except `GET`/`POST` require user to be logged in AND owner of playlist
 
@@ -59,3 +59,4 @@ Note: Not building out comment deleting/updating for minimum viable product
 
 ### `tags`
 - `POST /api/tags` - creation of genre's or tags
+- `GET /api/tags` - returns list of genre's and tags
