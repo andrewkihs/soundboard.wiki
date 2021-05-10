@@ -2,20 +2,16 @@
 - Root
     - App
       - Nav Top
-      - [Main content]
+      - [MainContent]
       - Rightbar
-        - Analytics
-        - Who to follow
-        - Likes
-        - Download
-        - Legal
+        
 
 All content above will render when logged in. Main content is largely tiled music carousel and song 
 
 # If not logged in:
 - `/`
-    - `Photo Carousel` 
-    - `Search bar`
+    - `SplashPhotoCarousel` 
+    - `SearchBar`
     - `TiledMusicCarousel`
 
 
@@ -26,27 +22,23 @@ All content above will render when logged in. Main content is largely tiled musi
 
 - `/discover`
   - `NavTop`
-  - `Main content`
-      - `Tiled music carousel`
+  - `MainContent`
+      - `TiledAlbumCarousel`
       - `Rightbar`
   - `AudioPlayhead`
 
 - `/stream`
   - `NavTop`
-  - `Main content`
+  - `MainContent`
       - `WaveFormAudio`
   - `RightBar`
-      - `UserAnalytics`
-      - `WhoToFollow`
-      - `UserLikes`
-      - `ListeningHistory`
   - `AudioPlayhead`
 
 # Either
 - `/username`
   - `NavTop`
-  - `Main content`
-      - `TileMusicCarousel`
-      - `Rightbar`
+  - `MainContent`
+      - `TileAlbumCarousel`
+      - `RightBar`
 
   - `AudioPlayhead`
