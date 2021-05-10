@@ -16,7 +16,7 @@ All content above will render when logged in. Main content is largely tiled musi
 - `/`
     - `Photo Carousel` 
     - `Search bar`
-    - `Tiled music carousel`
+    - `TiledMusicCarousel`
 
 
 - `/stream` and `/library` redirects to login page
@@ -29,11 +29,7 @@ All content above will render when logged in. Main content is largely tiled musi
   - `Main content`
       - `Tiled music carousel`
       - `Rightbar`
-        - `Analytics`
-        - `follow suggestions`
-        - `likes`
-  - `Playhead at bottom`
-    - `audioPlayhead`
+  - `AudioPlayhead`
 
 - `/stream`
   - `NavTop`
@@ -45,7 +41,6 @@ All content above will render when logged in. Main content is largely tiled musi
       - `UserLikes`
       - `ListeningHistory`
   - `AudioPlayhead`
-    - `audioPlayhead`
 
 # Either
 - `/username`
@@ -54,5 +49,4 @@ All content above will render when logged in. Main content is largely tiled musi
       - `TileMusicCarousel`
       - `Rightbar`
 
-  - `Playhead at bottom`
-    - `audioPlayhead`
+  - `AudioPlayhead`
