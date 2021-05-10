@@ -54,20 +54,20 @@
         3: {
           id: 3,
           title: "Aphex Twin songs",
-          authorID: 2,
+          authorId: 2,
         },
         4: {
           id: 4,
           title: "Hyperpop",
-          authorID: 2,
+          authorId: 2,
         },
       },
       likes: {
         // combination of liker/songID is unique
         1: {
           id: 1,
-          likerID: 1,
-          songID: 4,
+          likerId: 1,
+          songId: 4,
         },
         4: {
           id: 4,
@@ -92,24 +92,26 @@
       follows: {
         1: {
           id: 1,
-          followerID: 2,
-          followeeID: 1,
+          followerId: 2,
+          followeeId: 1,
         },
         3: {
           id: 3,
-          followerID: 3,
-          followeeID: 1,
+          followerId: 3,
+          followeeId: 1,
         },
       },
-      tags: {
-        // name of tag and how ID to be used as reference
+      tagJoins: {
+        // joins table that references songs and tagId sepear
         1: {
           id: 1,
-          tagName: "IDM",
+          tagId: 2,
+          songId: 1,
         },
         2: {
           id: 2,
-          tagName: "Experimental",
+          tagId: 2,
+          songId: 2,
         },
       },
       playlistJoins: {
@@ -121,8 +123,8 @@
         },
         2: {
           id: 2,
-          playlist_id: 3,
-          song_id: 4,
+          playlistId: 3,
+          songId: 4,
         },
       },
       tagsJoins: {
