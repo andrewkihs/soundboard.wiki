@@ -15,7 +15,7 @@ All content above will render when logged in. Main content is largely tiled musi
 # If not logged in:
 - `/`
     - `Photo Carousel` 
-    - `Search bar
+    - `Search bar`
     - `Tiled music carousel`
 
 
@@ -32,13 +32,8 @@ All content above will render when logged in. Main content is largely tiled musi
         - `Analytics`
         - `follow suggestions`
         - `likes`
-        - `download mobile app buttons`
-        - `legal`
   - `Playhead at bottom`
-    - `skip, shuffle, forward, repeat icons`
-    - `audio playhead`
-    - `song information and album art`
-    - `like, share, add to playlist icons`
+    - `audioPlayhead`
 
 - `/stream`
   - `NavTop`
@@ -50,10 +45,7 @@ All content above will render when logged in. Main content is largely tiled musi
       - `UserLikes`
       - `ListeningHistory`
   - `AudioPlayhead`
-    - `skip/shuffle/forward/repeat`
-    - `audio playhead`
-    - `song information`
-    - `like, share, add to playlist`
+    - `audioPlayhead`
 
 # Either
 - `/username`
@@ -61,14 +53,6 @@ All content above will render when logged in. Main content is largely tiled musi
   - `Main content`
       - `TileMusicCarousel`
       - `Rightbar`
-        - `UserAnalytics`
-        - `UserLikes`
-        - `Following`
-        - `user comments`
-        - `download mobile app buttons`
-        - `legal`
+
   - `Playhead at bottom`
-    - `skip/shuffle/forward/repeat`
-    - `audio playhead`
-    - `song information`
-    - `like, share, add to playlist`
+    - `audioPlayhead`
