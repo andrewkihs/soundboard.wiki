@@ -31,8 +31,6 @@
 | description   | string        |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-- index on `[:playlist_id, :title] unique: true`
-- index on `liker_id`
 - `artist_id` references `users`
 
 
